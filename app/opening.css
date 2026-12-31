@@ -1,0 +1,239 @@
+dialog.opening {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+  background: linear-gradient(var(--sky) 0%, #fff4d8 60%, #f8bd8b);
+  color: var(--fg);
+}
+.opening[open] {
+  animation: unveil 2.3s cubic-bezier(0.66, 0, 0.24, 1) forwards;
+}
+.opening::backdrop {
+  background: transparent;
+}
+.firstLight,
+.peakEast,
+.peakWest {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.opening .signature {
+  position: absolute;
+  text-align: center;
+  left: 0;
+  right: 0;
+  top: 16%;
+  font-weight: 550;
+  font-size: min(6.5vw, 9svh);
+  letter-spacing: -0.07em;
+  line-height: 1.15;
+  animation: signIn 0.72s 0.18s both;
+}
+.signature small {
+  display: block;
+  color: inherit;
+  font-size: clamp(10px, 1vw, 14px);
+  letter-spacing: 0.25em;
+  margin-bottom: 1.6vh;
+}
+.signature em {
+  font:
+    italic 1.13em/0.9 Georgia,
+    serif;
+}
+.dawn {
+  position: absolute;
+  width: min(38svh, 55vw);
+  aspect-ratio: 1;
+  left: 50%;
+  top: 56%;
+  transform: translate(-50%, -50%);
+  border-radius: 100%;
+  background: linear-gradient(#ff572b, #ffb342);
+  box-shadow:
+    0 0 0 1px #fff6,
+    0 0 0 24px #ffb84422,
+    0 0 0 52px #ffaf411a,
+    0 0 110px #ffc16177;
+  display: grid;
+  place-items: center;
+  animation: riseSun 1.25s cubic-bezier(0.16, 0.8, 0.3, 1) both;
+}
+.dawn svg {
+  width: 42%;
+  overflow: visible;
+  transform: translateY(-7%);
+}
+.dawn path {
+  fill: #fff9e9;
+  stroke: #fff9e9;
+  stroke-width: 0.55;
+  stroke-dasharray: 1;
+  animation: drawV 1s 0.35s both;
+}
+.peakEast,
+.peakWest {
+  background: var(--himalaya) right bottom / 100% 100% no-repeat;
+  top: auto;
+  animation: crest 1.55s cubic-bezier(0.15, 0.75, 0.27, 1) both;
+}
+.peakWest {
+  height: 70%;
+  width: 100%;
+  transform: scaleX(-1);
+  filter: saturate(0.66);
+  opacity: 1;
+}
+.peakEast {
+  height: 83%;
+  width: 100%;
+  mask-image: linear-gradient(to right, transparent, black 25%);
+  left: auto;
+  animation-delay: 0.06s;
+}
+.opening button {
+  position: absolute;
+  bottom: max(34px, 6svh);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  padding: 11px 20px;
+  color: #fff;
+  border-radius: 28px;
+  border: 1px solid #ffffff86;
+  background: #15394894;
+}
+.opening button:hover {
+  background: #fff;
+  color: #153948;
+}
+.opening button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+@keyframes unveil {
+  0%,
+  73% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+@keyframes drawV {
+  0% {
+    stroke-dashoffset: 1;
+    fill-opacity: 0;
+  }
+  65% {
+    fill-opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+@keyframes riseSun {
+  from {
+    translate: 0 46vh;
+    scale: 0.8;
+  }
+}
+@keyframes crest {
+  from {
+    translate: 0 23%;
+    opacity: 0.45;
+  }
+}
+@keyframes signIn {
+  from {
+    translate: 0 20px;
+    opacity: 0;
+  }
+}
+.mailGroup {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.copyMail {
+  padding: 9px 14px;
+  font-size: 14px;
+  border-radius: 25px;
+  border: 1px solid var(--edge);
+  background: #fff9;
+}
+.copyMail:hover {
+  background: #fffc;
+}
+.copyMail svg,
+.replayIntro svg {
+  width: 16px;
+  height: 16px;
+}
+.bottom {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.site:not(:has(.vista)) .replayIntro,
+.quiet .replayIntro {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  .site:not(.quiet) header:after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 3px;
+    transform-origin: left;
+    background: linear-gradient(90deg, #faaf53, #e84b21);
+    animation: readPage linear both;
+    animation-timeline: scroll(root);
+  }
+  @keyframes readPage {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  .peakWest {
+    width: 135%;
+    left: -38%;
+    height: 49%;
+  }
+  .peakEast {
+    width: 135%;
+    right: -22%;
+    height: 60%;
+  }
+  .dawn {
+    top: 49%;
+  }
+  .opening .signature {
+    font-size: 9vw;
+    top: 19%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .replayIntro,
+  .opening,
+  .site header:after {
+    display: none;
+  }
+}

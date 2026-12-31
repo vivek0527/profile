@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5115 >>
+stream
+BT /F2 23 Tf 0.07 0.11 0.19 rg 38 758 Td (Vivek Kumar Yadav) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 738 Td (Janakpur, Nepal) Tj ET
+BT /F1 10 Tf 0.16 0.29 0.70 rg 165 738 Td (vivek97465@gmail.com) Tj ET
+BT /F2 10 Tf 0.16 0.29 0.70 rg 360 738 Td (LinkedIn) Tj ET
+BT /F2 10 Tf 0.16 0.29 0.70 rg 445 738 Td (GitHub) Tj ET
+BT /F2 12 Tf 0.07 0.11 0.19 rg 38 714 Td (EDUCATION) Tj ET
+0.35 0.42 0.62 RG 0.5 w 38 709 m 574 709 l S
+BT /F2 10.8 Tf 0.07 0.11 0.19 rg 38 694 Td (National Institute of Technology Rourkela) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 694 Td (Aug 2023 - Jul 2027) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 680 Td (B.Tech in Computer Science and Engineering, Rourkela, Odisha. Expected graduation in July 2027.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 667 Td (Coursework: Data Structures and Algorithms, DBMS, AI, Machine Learning, Computer Networks, Operating Systems.) Tj ET
+BT /F2 12 Tf 0.07 0.11 0.19 rg 38 641 Td (RESEARCH EXPERIENCE) Tj ET
+0.35 0.42 0.62 RG 0.5 w 38 636 m 574 636 l S
+BT /F2 10.8 Tf 0.16 0.29 0.70 rg 38 621 Td (Rice Variety Classification | NIT Rourkela) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 621 Td (Jul - Nov 2026) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 607 Td (Built a classifier on 75,000 RGB grain images across Arborio, Basmati, Ipsala, Jasmine and Karacadag.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 594 Td (Compared ImageNet-pretrained VGG16 and Swin Transformer with a stratified 70/15/15 split.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 581 Td (Swin achieved 98.78% accuracy and macro F1 with about 79.5% fewer parameters than VGG16.) Tj ET
+BT /F2 10.8 Tf 0.16 0.29 0.70 rg 38 564 Td (Pancreatic Tumor Classification | GLA University) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 564 Td (Jun 2026) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 550 Td (Compared 36 pipelines for CT classification of pancreatic ductal adenocarcinoma and normal tissue.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 537 Td (Paired ResNet-50, InceptionV3, MobileViT and Swin Transformer with nine classifiers. Used MD5 deduplication) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 524 Td (and patient-level stratified splits. ResNet-50 with KNN reached 98.60% +/- 1.30% accuracy and) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 511 Td (98.63% +/- 1.27% F1 on unseen patients.) Tj ET
+BT /F2 12 Tf 0.07 0.11 0.19 rg 38 485 Td (ENGINEERING PROJECTS) Tj ET
+0.35 0.42 0.62 RG 0.5 w 38 480 m 574 480 l S
+BT /F2 10.8 Tf 0.16 0.29 0.70 rg 38 465 Td (TravelBuddy | Next.js, TypeScript, PostgreSQL, Prisma, Docker) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 465 Td (2026) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 451 Td (Built traveller, provider, staff and admin workflows for service discovery, booking and management.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 438 Td (Developed an LLM trip planner and retrieval-augmented recommendations grounded in destination data.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 425 Td (Designed relational models and documented API integrations, booking flows and Docker testing workflows.) Tj ET
+BT /F2 10.8 Tf 0.16 0.29 0.70 rg 38 408 Td (Digital Campus | Next.js, React, PostgreSQL, Prisma, Tailwind CSS) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 408 Td (2026) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 394 Td (Built a multi-tenant ERP with 13 role-based portals across attendance, exams, finance and payroll.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 381 Td (Implemented assignments, grading, report cards, fee allocations, payments, receipts and communication.) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 368 Td (Developed REST APIs with JWT authentication, bcrypt hashing, authorization middleware and Prisma.) Tj ET
+BT /F2 12 Tf 0.07 0.11 0.19 rg 38 342 Td (TECHNICAL SKILLS) Tj ET
+0.35 0.42 0.62 RG 0.5 w 38 337 m 574 337 l S
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 322 Td (Languages: Python, C++, Java, JavaScript, TypeScript, SQL) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 308 Td (Frameworks: Next.js, React, Node.js, FastAPI, Tailwind CSS, Prisma ORM) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 294 Td (Databases: PostgreSQL, MySQL, MongoDB, Supabase) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 280 Td (ML / AI: TensorFlow, scikit-learn, computer vision, deep learning, machine learning) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 266 Td (Cloud and DevOps: Docker, Git, GitHub, REST APIs, JWT, Supabase Auth) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 252 Td (Tools: VS Code, Jupyter, NumPy, Pandas, Firebase) Tj ET
+BT /F2 12 Tf 0.07 0.11 0.19 rg 38 229 Td (LEADERSHIP AND ACTIVITIES) Tj ET
+0.35 0.42 0.62 RG 0.5 w 38 224 m 574 224 l S
+BT /F2 10.8 Tf 0.07 0.11 0.19 rg 38 209 Td (CodeQuity Hackathon | NIT Rourkela) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 209 Td (Jul 2025) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 195 Td (Collaborated on digital tools for community challenges and received recognition for contributions.) Tj ET
+BT /F2 10.8 Tf 0.07 0.11 0.19 rg 38 178 Td (College Fest Volunteer | NIT Rourkela) Tj ET
+BT /F2 9.6 Tf 0.07 0.11 0.19 rg 457 178 Td (Spring 2024) Tj ET
+BT /F1 10 Tf 0.07 0.11 0.19 rg 38 164 Td (Helped organize technical workshops and managed student registrations.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [165 736 273 748] /Border [0 0 0] /A << /S /URI /URI (mailto:vivek97465@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [360 736 403.2 748] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/vivek1314/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [445 736 477.4 748] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivek0527) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38 619 282.944 631.8] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivek0527/rice-image-classification-) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38 562 317.9360000000001 574.8] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivek0527/pancreas_tumor) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38 463 393.75200000000007 475.8] /Border [0 0 0] /A << /S /URI /URI (https://github.com/211abhi/OrbyaTravels/tree/main/docs) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38 406 417.08000000000004 418.8] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivek0527/collegeerp) >> >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000307 00000 n 
+0000000377 00000 n 
+0000000452 00000 n 
+0000005618 00000 n 
+0000005759 00000 n 
+0000005913 00000 n 
+0000006057 00000 n 
+0000006232 00000 n 
+0000006405 00000 n 
+0000006590 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+6760
+%%EOF

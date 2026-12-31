@@ -1,0 +1,19 @@
+name: Portfolio
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install -g pnpm@11.5.2
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm check && pnpm lint && pnpm test
+      - run: pnpm build && pnpm verify
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm browser
+

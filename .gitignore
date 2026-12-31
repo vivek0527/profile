@@ -1,0 +1,29 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+next-env.d.ts
+
+.buildcheck/
+.partial-deps/
+!.env.example
+
+# Agent and tool artifacts
+.openai/
+AGENTS.md
+CLAUDE.md
+CONTENT-AUDIT.md
+
+# Local exports, archives, screenshots, and logs
+dist/
+*.zip
+*.log
+Browser-results.txt
+Portfolio.html
+Vivek-Portfolio.html
+Vivek_Portfolio*.html
+Start-Portfolio.cmd
+Digital-Campus.png
+Timeline.png
+Vivek-Portfolio.png

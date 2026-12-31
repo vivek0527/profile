@@ -1,0 +1,696 @@
+.opening .signature {
+  animation-delay: 0s;
+  animation-duration: 0.4s;
+}
+.signature .salute {
+  position: relative;
+  height: 2em;
+}
+.salute b {
+  position: absolute;
+  inset: 0;
+  font-weight: 500;
+  animation: greet 0.62s both;
+}
+.salute b:first-child {
+  font-size: 1.7em;
+  letter-spacing: normal;
+  line-height: 1.1;
+}
+.salute b:nth-child(2) {
+  animation-delay: 0.59s;
+}
+.salute b:last-child {
+  animation: arrive 0.27s 1.2s both;
+}
+@keyframes greet {
+  0%,
+  100% {
+    opacity: 0;
+    translate: 0 6px;
+  }
+  20%,
+  80% {
+    opacity: 1;
+    translate: 0 0;
+  }
+  100% {
+    translate: 0 -6px;
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: 0 6px;
+  }
+}
+.toolkit .badges,
+.experimentBoard .choices,
+.tokens,
+.stock,
+.patient > div,
+.storyControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+.toolkit .badges {
+  padding: 10px 0 25px;
+}
+.badges button,
+.choices button,
+.storyControls button,
+.tokens span {
+  border-radius: 30px;
+  padding: 11px 15px;
+  background: #fffaf1;
+  border: 1px solid #18364222;
+  font-size: 14px;
+  font-weight: 500;
+}
+.badges button {
+  position: relative;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+.badges button:active {
+  cursor: grabbing;
+}
+.badges button svg {
+  color: #24648a;
+}
+.badges button:nth-child(3n) svg {
+  color: #c24823;
+}
+.badges button:nth-child(3n + 1) svg {
+  color: #197461;
+}
+.badges [aria-pressed="true"],
+.choices [aria-pressed="true"],
+.storyControls button,
+.badges [aria-pressed="true"] svg {
+  background: #143a46;
+  color: white !important;
+}
+.skillStory {
+  border-radius: 17px;
+  padding: 23px;
+  background: #fffdf7;
+  animation: lift 0.4s both;
+}
+.skillStory h4 {
+  margin: 8px 0;
+}
+.skillStory p {
+  margin: 10px 0 16px;
+}
+.study .experiment {
+  display: grid;
+  grid-template-columns: 45% 50%;
+  gap: 5%;
+  align-items: center;
+  border-radius: 28px;
+  background: var(--chapter, #d9ece9);
+  padding: clamp(22px, 4vw, 58px);
+  margin: 48px 0 0;
+}
+.experiment h3 {
+  font-size: clamp(32px, 3.5vw, 52px);
+  line-height: 1.04;
+}
+.experiment summary {
+  font-size: 17px;
+  gap: 16px;
+}
+.experimentBoard {
+  padding: clamp(18px, 2.4vw, 38px);
+  background: #fffdf7;
+  border-radius: 19px;
+  box-shadow: 0 15px 28px #1536420d;
+  min-width: 0;
+}
+.experimentBoard label {
+  display: block;
+  font-weight: 500;
+}
+.experimentBoard input {
+  display: block;
+  width: 100%;
+  margin: 18px 0;
+  accent-color: #c03b1b;
+}
+.experimentBoard select {
+  border: 1px solid var(--edge);
+  margin-left: 10px;
+  border-radius: 16px;
+  padding: 8px;
+}
+.experimentBoard output {
+  display: block;
+  border-top: 1px solid var(--edge);
+  padding-top: 16px;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+.experimentBoard .choices {
+  margin-bottom: 14px;
+}
+.experimentBoard .primary {
+  background: #143a46;
+  color: white;
+  padding: 12px 20px;
+}
+.gate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 28px 0;
+}
+.gate svg {
+  width: 38px;
+  height: 38px;
+}
+.gate i {
+  width: 21%;
+  height: 3px;
+  background: #267970;
+  transform-origin: left;
+  animation: grow 0.55s both;
+}
+.gate i:nth-of-type(2) {
+  animation-delay: 0.55s;
+}
+.gate .denied {
+  background: repeating-linear-gradient(
+    to right,
+    #b44727 0 6px,
+    transparent 6px 10px
+  );
+}
+.tokens {
+  margin: 16px 0 26px;
+}
+.tokens span {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  animation: lift 0.35s both;
+}
+.tokens svg {
+  width: 16px;
+  height: 16px;
+}
+.tokens .match {
+  background: #d4f1dd;
+}
+.tokens .miss {
+  background: #ffe0cf;
+  text-decoration: line-through;
+}
+.compareCounts > div {
+  margin-top: 20px;
+  font-size: 15px;
+}
+.compareCounts > div div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  min-height: 28px;
+}
+.compareCounts i {
+  width: 7px;
+  height: 15px;
+  rotate: 27deg;
+  background: #cb6b24;
+  border-radius: 100%;
+  animation: lift 0.34s both;
+}
+.compareCounts > div + div i {
+  background: #11665e;
+}
+.patient {
+  margin: 18px 0;
+}
+.patient > div {
+  margin-top: 6px;
+}
+.patient span {
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  font: 500 15px var(--mono);
+  width: 20%;
+  aspect-ratio: 1;
+  background: #ffd690;
+}
+.patient [data-person="B"] {
+  background: #c1e4fb;
+}
+.patient [data-person="C"] {
+  background: #ded0fe;
+}
+.patient [data-person="D"] {
+  background: #a8e5d3;
+}
+.stock {
+  margin: 22px 0;
+}
+.stock svg {
+  width: 12%;
+  height: auto;
+  transition: opacity 0.3s;
+}
+.windowPane {
+  position: relative;
+  aspect-ratio: 1.5;
+  overflow: hidden;
+  background:
+    var(--himalaya) center / cover,
+    linear-gradient(#92d8ee, #ffeccc);
+  border: 7px solid #183744;
+  border-radius: 13px;
+  margin-bottom: 16px;
+}
+.dirtyPane {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle, #72563788 1px, transparent 3px) 0 0/25px 35px,
+    #90816b66;
+  backdrop-filter: blur(5px);
+}
+.windowPane i {
+  position: absolute;
+  height: 100%;
+  width: 3px;
+  background: white;
+}
+.storyControls {
+  justify-content: space-between;
+}
+.storyRail {
+  display: flex;
+  gap: 6px;
+  margin: 16px 0 22px;
+}
+.storyRail i {
+  flex: 1;
+  height: 5px;
+  border-radius: 8px;
+  background: var(--edge);
+  transition: background 0.4s;
+}
+.storyRail .filled {
+  background: var(--blue);
+}
+.study .readout,
+.study .nodes button {
+  border-radius: 16px;
+}
+.study .readout strong {
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+@media (max-width: 850px) {
+  .study .experiment {
+    grid-template-columns: 100%;
+    gap: 24px;
+  }
+  .experimentBoard .choices button {
+    font-size: 13px;
+    padding: 10px;
+  }
+  .toolkit .badges button {
+    font-size: 13px;
+    padding: 9px 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .salute b:not(:last-child) {
+    display: none;
+  }
+  .badges button {
+    touch-action: auto;
+  }
+}
+.craft > div {
+  display: grid;
+  gap: clamp(64px, 8vw, 130px);
+  margin-top: 60px;
+}
+.craftCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7%;
+  --tone: #c04b32;
+  --paperArt: #fbf9f0;
+}
+.craftCard:nth-child(2) {
+  flex-direction: row-reverse;
+  --tone: #3564b4;
+}
+.craftCard:nth-child(3) {
+  --tone: #7853ae;
+}
+.craftCard > div {
+  flex: 1;
+}
+.craftCard h4 {
+  font-size: clamp(25px, 2.35vw, 38px);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  margin: 0;
+}
+.craftCard p {
+  margin: 16px 0 24px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.craftCard .playArt {
+  width: 58%;
+  position: relative;
+  display: block;
+  color: #173e48;
+  background: none;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+.craftCard .playArt > svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: 1.05;
+}
+.playArt text {
+  font:
+    13px Arial,
+    sans-serif;
+  stroke: none;
+  fill: #324e59;
+}
+.playArt span {
+  position: absolute;
+  bottom: -30px;
+  right: 2%;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--tone);
+  font-size: 14px;
+  transition: transform 0.3s;
+}
+.playArt:hover span {
+  transform: translateY(-4px);
+}
+.playArt .signal,
+.playArt .solid {
+  color: var(--tone);
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+.playArt .solid {
+  fill: currentColor;
+  stroke: none;
+}
+.plane0 {
+  --fold: -95px;
+  transform: translateY(222px);
+}
+.plane1 {
+  --fold: -26px;
+  transform: translateY(148px);
+}
+.plane2 {
+  --fold: 43px;
+  transform: translateY(74px);
+}
+.plane3 {
+  --fold: 112px;
+}
+.guides {
+  opacity: 0.38;
+}
+.requestDot {
+  offset-path: path(
+    "M146 260C202 260 194 147 246 147H284C345 147 332 197 384 197"
+  );
+  offset-distance: 50%;
+}
+.readRow {
+  opacity: 0.24;
+}
+.scanBox {
+  transform: translate(170px, 149px);
+}
+.ray {
+  transform: translate(391px, 188px);
+  vector-effect: non-scaling-stroke;
+}
+.topRay {
+  transform: matrix(-144, -39, 0, 1, 391, 188);
+}
+.bottomRay {
+  transform: matrix(-144, 38, 0, 1, 391, 188);
+}
+.explanationStep {
+  animation: lift 0.4s both;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site:not(.quiet) .playArt:not(.running) * {
+    animation-play-state: paused !important;
+  }
+  .plane {
+    animation: unfoldPage 7s cubic-bezier(0.66, 0, 0.22, 1) both;
+  }
+  @keyframes unfoldPage {
+    0%,
+    9%,
+    93%,
+    100% {
+      translate: 0 var(--fold);
+    }
+    41%,
+    74% {
+      translate: 0 0;
+    }
+  }
+  .guides,
+  .layerLabel {
+    animation: showGuide 7s both;
+  }
+  .layerLabel {
+    animation-name: showLabel;
+  }
+  @keyframes showGuide {
+    0%,
+    10%,
+    91%,
+    100% {
+      opacity: 0;
+    }
+    35%,
+    75% {
+      opacity: 0.38;
+    }
+  }
+  @keyframes showLabel {
+    0%,
+    34%,
+    82%,
+    100% {
+      opacity: 0;
+      translate: -9px;
+    }
+    45%,
+    73% {
+      opacity: 1;
+      translate: 0;
+    }
+  }
+  .pointerArt {
+    animation: tapPage 7s both;
+  }
+  @keyframes tapPage {
+    0%,
+    45%,
+    72%,
+    100% {
+      translate: 0;
+    }
+    54%,
+    65% {
+      translate: -18px -5px;
+    }
+  }
+  .drawLine,
+  .drawBoxes rect {
+    stroke-dasharray: 1;
+    animation: traceArt 1.5s ease-out both;
+  }
+  @keyframes traceArt {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  .requestDot {
+    animation: roundTrip 6s ease-in-out both;
+  }
+  @keyframes roundTrip {
+    0%,
+    14%,
+    96%,
+    100% {
+      offset-distance: 0%;
+      opacity: 0;
+    }
+    18%,
+    93% {
+      opacity: 1;
+    }
+    39%,
+    46%,
+    77% {
+      offset-distance: 52%;
+    }
+    62%,
+    66% {
+      offset-distance: 100%;
+    }
+  }
+  .unlock {
+    animation: openRole 6s both;
+  }
+  @keyframes openRole {
+    0%,
+    30%,
+    90%,
+    100% {
+      fill: transparent;
+    }
+    38%,
+    80% {
+      fill: var(--tone);
+      fill-opacity: 0.28;
+    }
+  }
+  .readRow {
+    animation: findRow 6s both;
+  }
+  @keyframes findRow {
+    0%,
+    56% {
+      opacity: 0;
+    }
+    62%,
+    74% {
+      opacity: 0.45;
+    }
+    100% {
+      opacity: 0.18;
+    }
+  }
+  .scanBox,
+  .ray {
+    animation: scanRice 6s ease-in-out both;
+  }
+  .topRay {
+    --dy: -116;
+    animation-name: scanRay;
+  }
+  .bottomRay {
+    --dy: -39;
+    animation-name: scanRay;
+  }
+  @keyframes scanRice {
+    0%,
+    6% {
+      transform: translate(14px, 72px);
+    }
+    32% {
+      transform: translate(271px, 110px);
+    }
+    61% {
+      transform: translate(14px, 149px);
+    }
+    90%,
+    100% {
+      transform: translate(271px, 226px);
+    }
+  }
+  @keyframes scanRay {
+    0%,
+    6% {
+      transform: matrix(-300, var(--dy), 0, 1, 391, 188);
+    }
+    32% {
+      transform: matrix(-43, calc(var(--dy) + 38), 0, 1, 391, 188);
+    }
+    61% {
+      transform: matrix(-300, calc(var(--dy) + 77), 0, 1, 391, 188);
+    }
+    90%,
+    100% {
+      transform: matrix(-43, calc(var(--dy) + 154), 0, 1, 391, 188);
+    }
+  }
+  .scoreBar {
+    animation: scoreRice 6s both;
+  }
+  @keyframes scoreRice {
+    0%,
+    8% {
+      width: 6px;
+    }
+    27% {
+      width: 15px;
+    }
+    50% {
+      width: 28px;
+    }
+    90%,
+    100% {
+      transform: scaleX(1);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .playArt span {
+    display: none;
+  }
+  .craftCard .playArt {
+    cursor: default;
+  }
+}
+.quiet .playArt span {
+  display: none;
+}
+@media (max-width: 800px) {
+  .craft .craftCard {
+    flex-direction: column;
+    gap: 54px;
+    align-items: stretch;
+  }
+  .craftCard .playArt {
+    width: 100%;
+    max-width: 530px;
+    margin: auto;
+  }
+  .craft > div {
+    margin-top: 30px;
+  }
+  .playArt text {
+    font-size: 15px;
+  }
+}

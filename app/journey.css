@@ -1,0 +1,570 @@
+.section h2 em {
+  font:
+    italic 1.09em/0.91 Georgia,
+    serif;
+  letter-spacing: -0.072em;
+}
+.chapter:nth-of-type(even) .showcase {
+  order: 1;
+}
+.chapter .stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+}
+.stack span {
+  background: #ffffff75;
+  border: 1px solid #163d4919;
+  padding: 4px 10px;
+  border-radius: 28px;
+}
+.chapter .primary:hover,
+.switcher button[aria-pressed="true"] {
+  background: var(--fg);
+  color: white;
+}
+.chapter .primary:hover svg,
+.walk .row button:last-child:hover svg {
+  transform: translateX(4px);
+}
+.showcase {
+  min-width: 0;
+  position: relative;
+}
+.switcher {
+  width: fit-content;
+  margin: 0 auto 18px;
+  display: flex;
+  background: #ffffff92;
+  padding: 4px;
+  border-radius: 40px;
+}
+.switcher button {
+  border-radius: 30px;
+  padding: 10px 16px;
+  font-weight: 550;
+  font-size: 14px;
+}
+.switcher svg {
+  width: 15px;
+  height: 15px;
+}
+.chapter .stage {
+  border-radius: 24px;
+  animation: lift 0.5s both;
+}
+.showcase .stage:before,
+.showcase .stage:after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  width: 65%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #fffa;
+  box-shadow:
+    0 0 0 18px #ffffff0d,
+    0 0 0 40px #ffffff12;
+  left: -38%;
+  top: -35%;
+  animation: orbit 10s ease-in-out infinite alternate;
+}
+.showcase .stage:after {
+  inset: auto -36% -33% auto;
+  animation-delay: -6s;
+}
+.showcase .stage > * {
+  position: relative;
+  z-index: 1;
+}
+.showcase .lab3 {
+  --art: #5d579b;
+}
+.showcase .stage:focus-within .panel,
+.showcase .stage:hover .panel {
+  transform: none;
+}
+.walk {
+  width: min(90%, 420px);
+  background: #fffdf6;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 22px 30px #1234;
+  color: #103442;
+}
+.walk p {
+  color: #374f58;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+.steps:before {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  background: #dce4e3;
+}
+.steps button,
+.postcard a {
+  position: relative;
+  border-radius: 100%;
+  width: 36px;
+  height: 36px;
+  justify-content: center;
+  font: 500 14px var(--mono);
+  background: #e5e9e5;
+}
+.steps .visited,
+.walk .row button:last-child {
+  background: var(--tone);
+  color: white;
+}
+.steps button[aria-pressed="true"] {
+  outline: 2px solid var(--tone);
+  outline-offset: 3px;
+}
+.steps button:hover,
+.postcard a:hover {
+  transform: translateY(-3px);
+}
+.explanation {
+  animation: lift 0.5s both;
+  padding-top: 24px;
+  min-height: 250px;
+}
+.walk .row button {
+  font-size: 14px;
+}
+.walk .row button:last-child {
+  border-radius: 32px;
+  padding: 10px 14px;
+}
+@keyframes lift {
+  from {
+    opacity: 0.15;
+    translate: 0 16px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes orbit {
+  to {
+    translate: 12% 18%;
+    scale: 1.2;
+  }
+}
+.journey {
+  display: grid;
+  grid-template-columns: 44% 50%;
+  gap: 6%;
+  align-items: start;
+  --progress: 0;
+}
+.postcard {
+  position: sticky;
+  top: calc(50svh - min(34svh, 340px));
+  border-radius: 30px;
+  overflow: hidden;
+  background: linear-gradient(var(--sky), #fff2cf 70%);
+  height: clamp(420px, 68svh, 680px);
+  isolation: isolate;
+}
+.scenery,
+.ridge {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.ridge {
+  background: var(--himalaya) no-repeat 90% bottom;
+  background-size: auto 100%;
+  height: 66%;
+  top: auto;
+}
+.orb {
+  position: absolute;
+  background: linear-gradient(#ff6232, #ffc354);
+  width: 36%;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  top: 40%;
+  right: 13%;
+  transform: translateY(calc(-40% * var(--progress)));
+}
+.flight {
+  position: absolute;
+  top: calc(54% - 43% * var(--progress));
+  left: calc(15% + 48% * var(--progress));
+  width: 20%;
+  filter: drop-shadow(0 10px 10px #42271b22);
+}
+.aerostat {
+  width: 100%;
+  animation: floatUp 5s ease-in-out infinite;
+}
+@keyframes floatUp {
+  50% {
+    transform: translate(4px, -12px) rotate(4deg);
+  }
+}
+.year {
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  font: italic clamp(62px, 7.7vw, 138px)/1 Georgia;
+  letter-spacing: -0.09em;
+  animation: lift 0.48s;
+}
+.year small {
+  display: block;
+  color: inherit;
+  margin-bottom: 9px;
+}
+.postcard nav {
+  position: absolute;
+  display: flex;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 8px;
+  background: #fffcf0f2;
+  padding: 6px;
+  border-radius: 30px;
+}
+.postcard a {
+  background: none;
+  color: #163d49;
+}
+.postcard a[aria-current] {
+  background: #c03b1b;
+  color: white;
+}
+.postcard a[aria-current]:before {
+  display: none;
+}
+.stops {
+  position: relative;
+  display: grid;
+  gap: 28px;
+}
+.stops:before,
+.stops:after {
+  content: "";
+  position: absolute;
+  inset: 46px auto 0 23px;
+  width: 2px;
+  background: #cdd9d4;
+}
+.stops:after {
+  background: #d24a22;
+  transform: scaleY(var(--progress));
+  transform-origin: top;
+}
+.stopCard {
+  margin-left: 72px;
+  position: relative;
+  border-radius: 24px;
+  padding: 32px;
+  border: 1px solid var(--edge);
+  transition:
+    background 0.4s,
+    border-color 0.4s,
+    transform 0.4s;
+  z-index: 1;
+  scroll-margin-top: max(0px, calc(36svh - 92px));
+}
+.stopCard.current {
+  background: #ffe8be;
+  border-color: transparent;
+  transform: translateX(6px);
+}
+.stopCard:nth-child(even).current {
+  background: #d3ece6;
+}
+.stopCard h3 {
+  font-size: clamp(26px, 2.65vw, 48px);
+  margin: 12px 0;
+}
+.stopCard strong {
+  font-size: 16px;
+  font-weight: 550;
+}
+.stopCard p {
+  margin-bottom: 6px;
+}
+.stopCard .under {
+  margin-top: 15px;
+}
+.stopIcon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: -73px;
+  top: 24px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1px solid var(--edge);
+  z-index: 1;
+  transition: all 0.5s;
+}
+.current .stopIcon {
+  background: #c03b1b;
+  color: white;
+  transform: translateX(-6px) rotate(-10deg) scale(1.1);
+}
+.finding {
+  margin-bottom: 24px;
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  font: 500 14px var(--mono);
+  min-height: 125px;
+}
+.finding small {
+  margin-bottom: 10px;
+  color: var(--fg);
+}
+.resultBar {
+  display: grid;
+  grid-template-columns: 58px 1fr 32px;
+  align-items: center;
+  gap: 14px;
+}
+.resultBar div {
+  background: #fffc;
+  border-radius: 5px;
+}
+.resultBar i {
+  display: block;
+  height: 23px;
+  transform-origin: left;
+  background: #b94c20;
+  border-radius: 5px;
+}
+.resultBar:last-child i {
+  background: #164454;
+}
+.dots {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 5px;
+}
+.dots i {
+  height: 15px;
+  background: #205888;
+  border-radius: 4px;
+}
+.dots i:nth-child(n + 10) {
+  background: #32759e;
+}
+.dots i:nth-child(n + 19) {
+  background: #348b99;
+}
+.dots i:nth-child(n + 28) {
+  background: #166866;
+}
+.halves a:hover .dots i {
+  animation: flash 1s ease-in-out both;
+}
+.halves a:hover .resultBar i {
+  animation: grow 0.75s both;
+}
+@keyframes flash {
+  50% {
+    scale: 0.55;
+    background: #fff;
+  }
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+#github .repo {
+  padding-inline: 18px;
+  border-radius: 15px;
+  border-top: none;
+  background: #e0ece6;
+  margin-bottom: 10px;
+  transition:
+    transform 0.3s,
+    background 0.4s;
+}
+#github .repo:nth-of-type(3n + 2) {
+  background: #e0ecf7;
+}
+#github .repo:nth-of-type(3n) {
+  background: #f7e8ce;
+}
+#github .repo:hover {
+  transform: translateX(6px);
+  background: #ffe0b0;
+  color: var(--fg);
+}
+#github .repo:hover svg {
+  transform: rotate(-35deg) scale(1.3);
+}
+.about details[open] > *:not(summary) {
+  animation: lift 0.4s both;
+}
+.about > div + div {
+  padding: 28px;
+  background: #dceef1;
+  border-radius: 24px;
+}
+footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+footer:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--himalaya) right 0 bottom 35% / auto 137% no-repeat;
+  opacity: 0.28;
+  animation: driftRidge 16s ease-in-out alternate infinite;
+}
+@keyframes driftRidge {
+  to {
+    transform: scale(1.08);
+  }
+}
+@supports (animation-timeline: view()) {
+  .site:not(.quiet)
+    :is(
+      .section h2,
+      .stopCard p,
+      .repo,
+      .about details,
+      .finding,
+      .chapter .stack,
+      .halves h3
+    ) {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 95%;
+  }
+  .site:not(.quiet) .halves a:not(:hover) .resultBar i {
+    animation: grow linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+  }
+}
+.quiet .postcard,
+.quiet .stops:after {
+  display: none;
+}
+.quiet .journey {
+  display: block;
+}
+.quiet .chapter {
+  padding: 32px 4%;
+}
+@media (max-width: 1000px) {
+  .journey {
+    grid-template-columns: 39% 57%;
+    gap: 4%;
+  }
+  .stopCard {
+    padding: 20px;
+  }
+  .switcher button {
+    padding: 10px;
+    font-size: 13px;
+  }
+  .walk {
+    padding: 18px;
+  }
+}
+@media (max-width: 800px) {
+  .chapter:nth-of-type(even) .showcase {
+    order: 0;
+  }
+  .journey {
+    display: block;
+  }
+  .postcard {
+    position: relative;
+    height: 320px;
+    top: 0;
+    margin-bottom: 30px;
+  }
+  .ridge {
+    height: 80%;
+    background-size: max(125%, 540px) 100%;
+  }
+  .flight {
+    width: 65px;
+    top: 15%;
+    left: 65%;
+  }
+  .orb {
+    top: 32%;
+    width: 115px;
+  }
+  .stops {
+    gap: 16px;
+  }
+  .stopCard {
+    margin-left: 46px;
+    padding: 19px;
+  }
+  .stopIcon {
+    width: 34px;
+    height: 34px;
+    left: -47px;
+  }
+  .stopIcon svg {
+    width: 18px;
+  }
+  .stops:before,
+  .stops:after {
+    left: 16px;
+  }
+  .stopCard.current {
+    transform: none;
+  }
+  .current .stopIcon {
+    transform: rotate(-10deg);
+  }
+  .chapter .stage {
+    padding-block: 20px;
+  }
+
+  .halves a {
+    padding: 22px;
+  }
+  .about > div + div {
+    padding: 18px;
+  }
+  .finding {
+    font-size: 12px;
+  }
+  .section h2 {
+    font-size: clamp(42px, 10vw, 68px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flight {
+    top: 25%;
+    left: 64%;
+  }
+  .orb,
+  .stops:after,
+  .stopCard.current {
+    transform: none;
+  }
+}
